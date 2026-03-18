@@ -1,0 +1,68 @@
+role
+
+moi:  
+aaly : concept design / storyboard / sound/ modeling / texture / Rig / Render
+gael : layout 3D / sound/  modeling / vion vion / Simulation ; FX / Render / compositing
+max : mg , BOT odelin/ RIG ROBOT/ / (texture) / Simulatin ; FX / (lighting) , Render
+amelia : modeling ,Bat/ doc de prod / (texture) / Anim Robot / Render
+
+
+Faire duplication tableau
+
+Ne pas surcharger les task et remplir le notion de screen (moodboard avancé) -> pour se relayer
+
+Quelqu'un doit avoir un rôle de validateur (UV Modé etc) 
+
+Mettre en place un drive en place pour le partage des fichiers, documents 
+
+Utiliser Github ? Pour avoir le suivi des fichiers (pour les datas) (mettre fichiers en ligne si problèmes)
+
+Mettre en place une bible technique pour le ref editor, Uv, nomenclature, rename etc
+
+Approfondir le temps de prod (preview estimation de temps de prod) 
+-> auto évaluation de son temps de prod
+
+
+
+Mélange l'agile scrum et waterfall
+
+Faire valider en preprod un mini durama de blocking pour définir la direction artistique 
+-> regarder la DA de chaque personne pour trouver la bonne
+
+
+
+eviter un effet entonoir
+structurer methode afin que tt le monde puisse avoir la main = automatiser la production
+
+Da meme dans le réalisme = SE CALIBRER
+DIRECTION Artistique et narrative
+5s 
+
+
+TEAM TASK = 5
+
+SCRIPT = 7
+
+STORYBOARD = 6
+
+ANIMATIQUE  = 5
+
+3D LAYOUT = 8
+
+MODELLING = 10
+
+SCULPT = 8
+
+TEXTURE = 9
+
+RIGGING = 5
+
+ANIMATION = 7
+
+SIMULATION = 5
+
+LIGHTING = 8
+
+COMPOSITING = 7
+
+MUSIC = 5
